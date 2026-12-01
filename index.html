@@ -1,422 +1,203 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="color-scheme" content="light">
-    <title>Darius Giannoli | EPFL Computer Science & Robotics Researcher</title>
-    <meta name="description" content="Darius Giannoli is a Computer Science student at EPFL working on world models and morphing drones at the Laboratory of Intelligent Systems.">
-    <meta name="author" content="Darius Dayu Giannoli">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://dariusgiannoli.com/">
-    <meta property="og:title" content="Darius Giannoli | EPFL Computer Science & Robotics Researcher">
-    <meta property="og:description" content="Computer Science student at EPFL working on world models and morphing drones at the Laboratory of Intelligent Systems.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://dariusgiannoli.com/">
-    <meta property="og:image" content="https://dariusgiannoli.com/assets/images/profile.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Darius Giannoli | EPFL Computer Science & Robotics Researcher">
-    <meta name="twitter:description" content="Computer Science student at EPFL working on world models and morphing drones at the Laboratory of Intelligent Systems.">
-    <meta name="twitter:image" content="https://dariusgiannoli.com/assets/images/profile.png">
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "Darius Dayu Giannoli",
-            "alternateName": "Darius Giannoli",
-            "url": "https://dariusgiannoli.com/",
-            "image": "https://dariusgiannoli.com/assets/images/profile.png",
-            "email": "mailto:darius.giannoli@epfl.ch",
-            "affiliation": {
-                "@type": "CollegeOrUniversity",
-                "name": "EPFL"
-            },
-            "sameAs": [
-                "https://github.com/DariusGiannoli",
-                "https://linkedin.com/in/darius-giannoli",
-                "https://scholar.google.com/citations?user=P0OFTWoAAAAJ&hl=en&oi=ao"
-            ],
-            "knowsAbout": [
-                "Robotics",
-                "Wearable robotics",
-                "Haptic feedback",
-                "Human-robot interaction",
-                "Computer vision"
-            ]
-        }
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="assets/images/profile.webp" as="image" type="image/webp" fetchpriority="high">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261106-prosthesis-video">
-    <script>
-        // Balloons Birthday Animation - show only on March 16
-        document.addEventListener('DOMContentLoaded', function() {
-            const today = new Date();
-            if ((today.getMonth() === 2 && today.getDate() === 16) || (today.getMonth() === 2 && today.getDate() === 15) || (today.getMonth() === 2 && today.getDate() === 17)) { // March 16 (le 15 pour Singap au cas ou)
-                const container = document.createElement('div');
-                container.id = 'balloon-birthday-container';
-                document.body.appendChild(container);
-
-                const colors = ['#ff6b6b', '#feca57', '#48dbfb', '#1dd1a1', '#a855f7', '#fb923c', '#f472b6', '#34d399'];
-
-                for (let i = 0; i < 40; i++) {
-                    const color = colors[Math.floor(Math.random() * colors.length)];
-                    const delay = (Math.random() * 6).toFixed(2);
-                    const duration = (8 + Math.random() * 6).toFixed(1);
-                    const sway = (1.8 + Math.random() * 1.5).toFixed(1);
-
-                    const wrapper = document.createElement('div');
-                    wrapper.className = 'balloon-wrapper';
-                    wrapper.style.left = (Math.random() * 92 + 2) + 'vw';
-                    wrapper.style.setProperty('--delay', delay + 's');
-                    wrapper.style.setProperty('--duration', duration + 's');
-                    wrapper.style.setProperty('--sway', sway + 's');
-
-                    const balloon = document.createElement('div');
-                    balloon.className = 'balloon-birthday';
-                    balloon.style.setProperty('--color', color);
-
-                    const string = document.createElement('div');
-                    string.className = 'balloon-string';
-
-                    wrapper.appendChild(balloon);
-                    wrapper.appendChild(string);
-                    container.appendChild(wrapper);
-                }
-
-                const msg = document.createElement('div');
-                msg.id = 'birthday-message';
-                msg.innerHTML = `
-                    <span class="bday-emoji">🎂</span>
-                    <div class="bday-text">
-                        <span class="bday-title">It is Darius' Birthday!</span>
-                        <span class="bday-sub">Wish him an amazing day 🎉</span>
-                    </div>
-                    <span class="bday-emoji">🎈</span>
-                `;
-                document.body.appendChild(msg);
-
-                setTimeout(() => {
-                    container.style.transition = 'opacity 1s ease';
-                    container.style.opacity = '0';
-                    msg.style.transition = 'opacity 1s ease';
-                    msg.style.opacity = '0';
-                    setTimeout(() => { container.remove(); msg.remove(); }, 1000);
-                }, 13000);
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="light" />
+        <title>Darius Dayu Giannoli | Robotics at EPFL</title>
+        <meta
+            name="description"
+            content="Robotics research and engineering by Darius Giannoli at EPFL, from morphing drones and aerial swarms to humanoids and prosthetic hands."
+        />
+        <meta name="author" content="Darius Dayu Giannoli" />
+        <link rel="canonical" href="https://dariusgiannoli.com/" />
+        <meta property="og:title" content="Darius Dayu Giannoli | Robotics at EPFL" />
+        <meta
+            property="og:description"
+            content="Robotics research and engineering by Darius Giannoli at EPFL, from morphing drones and aerial swarms to humanoids and prosthetic hands."
+        />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://dariusgiannoli.com/" />
+        <meta property="og:image" content="https://dariusgiannoli.com/assets/images/profile.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="stylesheet" href="/styles.css" />
+        <link rel="stylesheet" href="/birthday.css" />
+        <script defer src="/home.js"></script>
+        <script defer src="/birthday.js"></script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": "Darius Dayu Giannoli",
+                "alternateName": "Darius Giannoli",
+                "url": "https://dariusgiannoli.com/",
+                "image": "https://dariusgiannoli.com/assets/images/profile.png",
+                "email": "mailto:darius.giannoli@epfl.ch",
+                "affiliation": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "EPFL"
+                },
+                "sameAs": [
+                    "https://github.com/DariusGiannoli",
+                    "https://linkedin.com/in/darius-giannoli",
+                    "https://scholar.google.com/citations?user=P0OFTWoAAAAJ&hl=en&oi=ao"
+                ],
+                "knowsAbout": [
+                    "Robotics",
+                    "Wearable robotics",
+                    "Haptic feedback",
+                    "Human-robot interaction",
+                    "Computer vision"
+                ]
             }
-        });
-    </script>
-</head>
-<body>
-    <nav aria-label="Main navigation">
-        <a href="index.html" class="logo">Darius Dayu Giannoli</a>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#publications">Publications</a></li>
-            <li><a href="#research">Research</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <header id="about" class="hero">
-            <div class="hero-content">
-                <div class="hero-photo">
-                    <img src="assets/images/profile.webp" alt="Darius Giannoli" width="320" height="320" loading="eager" fetchpriority="high" decoding="async">
-                </div>
-                <div class="hero-text">
-                    <h1>Darius Dayu Giannoli</h1>
-                    <p class="subtitle">Student Researcher · LIS, EPFL</p>
-                    <p class="intro">
-                        I’m a Computer Science student at EPFL working on world models and morphing drones at the Laboratory of Intelligent Systems. My background includes aerial robotics, haptics, and human–robot interaction.
-                    </p>
-                    <p class="links">
-                        <a href="https://github.com/DariusGiannoli" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <span class="sep">·</span>
-                        <a href="https://linkedin.com/in/darius-giannoli" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        <span class="sep">·</span>
-                        <a href="https://scholar.google.com/citations?user=P0OFTWoAAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-                        <span class="sep">·</span>
-                        <a href="#" onclick="openCV(); return false;">CV</a>
-                    </p>
-                    <p class="construction-note">Website under construction.</p>
-                </div>
+        </script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="site-header">
+            <div class="wrap header-inner">
+                <a class="wordmark" href="/" aria-current="page">Darius Giannoli</a>
+                <nav aria-label="Main navigation">
+                    <a href="/work/">Work</a>
+                    <a href="/#publications">Publications</a>
+                    <a href="/assets/cv.pdf" aria-label="CV (PDF)">CV</a>
+                </nav>
             </div>
         </header>
-
-        <section id="publications">
-            <h2>Publications</h2>
-            <article class="publication-entry">
-                <p class="publication-year">2027</p>
-                <div class="publication-content">
-                    <h3 class="publication-title"><a href="https://arxiv.org/html/2609.18881" class="inline-link" target="_blank" rel="noopener noreferrer">Body-Motion Control of a Simulated Aerial Swarm from a First-Person View</a></h3>
-                    <p class="publication-meta">Yang Chen<sup>†</sup>, <strong>Darius Giannoli<sup>†</sup></strong>, and Dario Floreano</p>
-                    <p class="publication-meta"><span class="publication-venue">Accepted to IEEE SII 2027</span> · <sup>†</sup>Equal contribution</p>
-                    <div class="resource-links" role="group" aria-label="Body-motion control paper resources">
-                        <a href="https://arxiv.org/abs/2609.18881" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
-                        <a href="https://arxiv.org/pdf/2609.18881" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
+        <main id="main" class="wrap" tabindex="-1">
+            <section id="about" class="intro">
+                <div>
+                    <h1>Darius Dayu Giannoli</h1>
+                    <p>
+                        I study computer science at EPFL. At the
+                        <a href="https://www.epfl.ch/labs/lis/">Laboratory of Intelligent Systems</a
+                        >, I’m exploring how a drone can learn to control its flight as it changes
+                        shape.
+                    </p>
+                    <div class="links">
+                        <a href="mailto:darius.giannoli@epfl.ch">Email</a
+                        ><a href="https://scholar.google.com/citations?user=P0OFTWoAAAAJ&amp;hl=en"
+                            >Google Scholar</a
+                        ><a href="https://github.com/DariusGiannoli">GitHub</a>
                     </div>
                 </div>
-            </article>
-        </section>
-
-        <section id="research" class="research-section">
-            <h2>Research</h2>
-
-            <div class="entry">
-                <div class="entry-left">
-                    <img src="assets/logos/lis.png" alt="" class="logo-img">
+                <img
+                    src="/assets/images/profile.webp"
+                    alt="Portrait of Darius Giannoli"
+                    width="320"
+                    height="320"
+                    decoding="async"
+                />
+            </section>
+            <section id="research" class="selected">
+                <div class="section-head" id="projects">
+                    <h2>Selected work</h2>
+                    <a href="/work/">All work</a>
                 </div>
-                <div class="entry-main">
-                    <h3 class="entry-title">Laboratory of Intelligent Systems <span class="lab-professor">(<a href="https://www.epfl.ch/labs/lis/" class="inline-link" target="_blank" rel="noopener noreferrer">Prof. Dario Floreano</a>)</span></h3>
-                    <p class="entry-org">EPFL · Student Researcher</p>
-                    <p class="entry-meta">Jun 2025 – Present</p>
-                    <div class="entry-projects">
-                        <div class="entry-project">
-                            <h4 class="entry-project-title">World Models &amp; Morphing Drones</h4>
-                            <p class="entry-meta">Sep 2026 – Present · Current project</p>
-                            <p class="entry-desc">Developing world models to jointly control flight and morphology in morphing quadrotors.</p>
-                        </div>
-                        <div class="entry-project" id="swarm-control">
-                            <h4 class="entry-project-title">Drone Swarm Control, Haptics &amp; Embodiment</h4>
-                            <p class="entry-meta">Started Jun 2025 · Completed project</p>
-                            <p class="entry-desc">Investigated body-motion control for first-person-view drone swarm teleoperation. Developed wearable vibration and compression feedback and conducted behavioral studies on multi-channel tactile encoding.</p>
-                            <figure class="research-video">
-                                <div class="video-frame">
-                                    <button class="video-preview" type="button" data-youtube-id="TvPpD1oifpQ" aria-label="Play the drone swarm demonstration, muted by default">
-                                        <img src="https://i.ytimg.com/vi/TvPpD1oifpQ/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
-                                        <span class="video-play" aria-hidden="true">▶</span>
-                                    </button>
-                                </div>
-                                <figcaption>Body-motion control demonstration</figcaption>
-                            </figure>
-                            <div class="resource-links" role="group" aria-label="Drone swarm project resources">
-                                <a href="https://github.com/DariusGiannoli/SwarmControl" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                                <a href="https://arxiv.org/abs/2609.18881" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
-                                <a href="https://www.youtube.com/watch?v=TvPpD1oifpQ" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="entry">
-                <div class="entry-left">
-                    <img src="assets/logos/nus_logo.png" alt="" class="logo-img">
-                </div>
-                <div class="entry-main">
-                    <h3 class="entry-title">Soft Robotics Laboratory <span class="lab-professor">(<a href="https://cde.nus.edu.sg/me/staff/cecilia-laschi/" class="inline-link" target="_blank" rel="noopener noreferrer">Prof. Cecilia Laschi</a>)</span></h3>
-                    <p class="entry-org">National University of Singapore · Research Intern</p>
-                    <div class="entry-projects">
-                        <div class="entry-project">
-                            <h4 class="entry-project-title">Triaxial Soft Sensors</h4>
-                            <p class="entry-meta">Jul – Sep 2026</p>
-                            <p class="entry-desc">Developed embedded firmware for chaining triaxial soft sensors. Calibrated sensors and processed signals for integration into deformable robots.</p>
+                <article id="swarm-control" class="feature">
+                    <a
+                        class="visual swarm"
+                        href="/work/swarm-control/"
+                        aria-label="Read the swarm control study"
+                        ><img
+                            src="/assets/media/swarm/demo.jpg"
+                            alt="An operator wearing a VR headset steers a swarm through a simulated obstacle course."
+                            width="1280"
+                            height="720"
+                            decoding="async"
+                    /></a>
+                    <div class="feature-copy">
+                        <p class="meta">EPFL LIS · IEEE SII 2027</p>
+                        <h3>
+                            <a href="/work/swarm-control/"
+                                >Steering a simulated swarm with body motion</a
+                            >
+                        </h3>
+                        <p>
+                            We compared body motion with a handheld controller. Fourteen people
+                            completed the course in 19.4% less time with body motion, though they
+                            reported greater physical demand.
+                        </p>
+                        <div class="links">
+                            <a href="/work/swarm-control/">Read the study</a
+                            ><a href="https://arxiv.org/abs/2609.18881">Paper</a>
                         </div>
                     </div>
-                </div>
-            </div>
-
-            <div class="entry" id="ntu-research">
-                <div class="entry-left">
-                    <img src="assets/logos/ntu.svg" alt="" class="logo-img">
-                </div>
-                <div class="entry-main">
-                    <h3 class="entry-title">Robotics Research Center <span class="lab-professor">(<a href="https://www.ntu.edu.sg/rrc/robotics-research-centre-groups/humanoid-ai-group" class="inline-link" target="_blank" rel="noopener noreferrer">Prof. Xie Ming</a>)</span></h3>
-                    <p class="entry-org">Nanyang Technological University · Student Researcher</p>
-                    <div class="entry-projects">
-                        <div class="entry-project">
-                            <h4 class="entry-project-title">Recognition Benchmark</h4>
-                            <p class="entry-meta">Feb – Mar 2026 · Global Connect Fellowship</p>
-                            <p class="entry-desc">Benchmarked lightweight object-recognition models and explored stereo depth estimation.</p>
-                            <div class="resource-links" role="group" aria-label="Recognition Benchmark resources">
-                                <a href="https://github.com/DariusGiannoli/RecognitionBenchmark" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-                                <a href="assets/posters/ntu-recognition-benchmark.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf">Poster (PDF) <span aria-hidden="true">↗</span></a>
-                            </div>
-                            <figure class="research-photo">
-                                <a href="assets/media/ntu/ming.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the NTU Robotics Research Center photo">
-                                    <img src="assets/media/ntu/ming.webp" alt="At the Robotics Research Center, NTU" width="800" height="600" loading="lazy" decoding="async">
-                                </a>
-                            </figure>
-                        </div>
+                </article>
+                <article id="mina" class="feature">
+                    <a
+                        class="visual pair"
+                        href="/work/mina/"
+                        aria-label="Explore the Mina humanoid project"
+                    >
+                        <img
+                            src="/assets/media/mina/teleop-poster.jpg"
+                            alt="A VR operator beside Mina at the workbench."
+                            width="270"
+                            height="480"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                        <img
+                            src="/assets/media/mina/mina-poster.jpg"
+                            alt="Mina supported by a frame during a lab demonstration."
+                            width="282"
+                            height="480"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </a>
+                    <div class="feature-copy">
+                        <p class="meta">EPFL AI Team · 2025–26</p>
+                        <h3><a href="/work/mina/">Mina humanoid</a></h3>
+                        <p>
+                            I launched and led a nine-student team building Mina, a humanoid based
+                            on Berkeley Humanoid Lite. I worked on VR teleoperation and imitation
+                            learning for grasping.
+                        </p>
+                        <div class="links"><a href="/work/mina/">Explore Mina</a></div>
                     </div>
-                </div>
-            </div>
-
-        </section>
-
-        <section id="projects">
-            <h2>Projects</h2>
-
-            <div class="entry" id="mina">
-                <div class="entry-left">
-                    <img src="assets/logos/ai-team.png" alt="" class="logo-img">
-                </div>
-                <div class="entry-main">
-                    <p class="entry-title"><a href="https://github.com/SAPIEN-AIT" class="inline-link" target="_blank" rel="noopener noreferrer">SAPIEN — Mina Humanoid</a></p>
-                    <p class="entry-org">Humanoid Robotics Project Lead · EPFL AI Team</p>
-                    <p class="entry-meta">Dec 2025 – Jul 2026</p>
-                    <p class="entry-desc">Led development of Mina, a humanoid robot based on the Berkeley Humanoid Lite.</p>
-                    <div class="project-media-header">
-                        <p>Videos &amp; photos</p>
-                        <div class="project-media-controls" role="group" aria-label="Mina gallery navigation">
-                            <button type="button" data-media-direction="-1" aria-controls="mina-media" aria-label="Previous Mina photos and videos" disabled>←</button>
-                            <button type="button" data-media-direction="1" aria-controls="mina-media" aria-label="Next Mina photos and videos">→</button>
-                        </div>
+                </article>
+                <article class="compact" id="npulse">
+                    <div>
+                        <p class="meta">EPFL N-Pulse · 2025</p>
+                        <h3><a href="/work/prostgrasp/">ProstGrasp</a></h3>
+                        <p>
+                            I led the software and haptics team developing vision- and voice-guided
+                            grasping for a prosthetic hand.
+                        </p>
                     </div>
-                    <div class="project-media" id="mina-media" role="region" aria-label="Mina videos and photos" tabindex="0">
-                        <figure>
-                            <video controls muted playsinline preload="none" poster="assets/media/mina/mina-poster.jpg" aria-label="Mina demonstration, silent video">
-                                <source src="assets/media/mina/mina.mp4" type="video/mp4">
-                                <a href="assets/media/mina/mina.mp4">Watch the Mina demonstration</a>.
-                            </video>
-                            <figcaption>Mina demonstration</figcaption>
-                        </figure>
-                        <figure>
-                            <video controls muted playsinline preload="none" poster="assets/media/mina/teleop-poster.jpg" aria-label="VR teleoperation, silent video">
-                                <source src="assets/media/mina/teleoperation.mp4" type="video/mp4">
-                                <a href="assets/media/mina/teleoperation.mp4">Watch the teleoperation demonstration</a>.
-                            </video>
-                            <figcaption>VR teleoperation</figcaption>
-                        </figure>
-                        <figure>
-                            <a href="assets/media/mina/team.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo of the Mina team">
-                                <img src="assets/media/mina/team.jpg" alt="The Mina team gathered around the humanoid robot" width="1066" height="1600" loading="lazy" decoding="async">
-                            </a>
-                            <figcaption>The Mina team</figcaption>
-                        </figure>
-                        <figure>
-                            <a href="assets/media/mina/nvidia-demo.webp" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Mina photo from NVIDIA Robotics">
-                                <img src="assets/media/mina/nvidia-demo.webp" alt="Mina demonstration featured in a NVIDIA Robotics post" width="900" height="1607" loading="lazy" decoding="async">
-                            </a>
-                            <figcaption>NVIDIA Robotics</figcaption>
-                        </figure>
+                    <a href="/work/prostgrasp/">See the build</a>
+                </article>
+            </section>
+            <section id="publications" class="publications">
+                <h2>Publications</h2>
+                <article>
+                    <p class="meta">Accepted to IEEE SII 2027</p>
+                    <h3>
+                        <a href="https://arxiv.org/abs/2609.18881"
+                            >Body-Motion Control of a Simulated Aerial Swarm from a First-Person
+                            View</a
+                        >
+                    </h3>
+                    <p>
+                        Yang Chen<sup>*</sup>, <strong>Darius Giannoli<sup>*</sup></strong
+                        >, and Dario Floreano <span class="credit">* Equal contribution</span>
+                    </p>
+                    <div class="links">
+                        <a href="https://arxiv.org/abs/2609.18881">Paper</a
+                        ><a href="https://arxiv.org/pdf/2609.18881">PDF</a
+                        ><a href="/work/swarm-control/">Project</a>
                     </div>
-                </div>
+                </article>
+            </section>
+        </main>
+        <footer class="wrap footer">
+            <span>Darius Dayu Giannoli</span>
+            <div class="links">
+                <a href="mailto:darius.giannoli@epfl.ch">Email</a
+                ><a href="https://linkedin.com/in/darius-giannoli">LinkedIn</a>
             </div>
-
-            <div class="entry" id="npulse">
-                <div class="entry-left">
-                    <img src="assets/logos/npulse.svg" alt="" class="logo-img">
-                </div>
-                <div class="entry-main">
-                    <p class="entry-title"><a href="https://github.com/DariusGiannoli/ProstGrasp" class="inline-link" target="_blank" rel="noopener noreferrer">N-Pulse — ProstGrasp</a></p>
-                    <p class="entry-org">Team Lead, Software &amp; Haptics · EPFL</p>
-                    <p class="entry-meta">Sep 2025 – Nov 2025</p>
-                    <p class="entry-desc">Led 12 master's students across software, firmware, and machine learning to develop vision- and audio-based grasping for prosthetic hands.</p>
-                    <div class="project-media project-media-single" aria-label="ProstGrasp demonstration">
-                        <figure>
-                            <video controls muted playsinline preload="none" poster="assets/media/npulse/prosthesis-poster.jpg" aria-label="ProstGrasp prosthetic hand demonstration, silent video">
-                                <source src="assets/media/npulse/prosthesis.mp4" type="video/mp4">
-                                <a href="assets/media/npulse/prosthesis.mp4">Watch the ProstGrasp demonstration</a>.
-                            </video>
-                            <figcaption>ProstGrasp demonstration</figcaption>
-                        </figure>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="education">
-            <h2>Education</h2>
-
-            <div class="entry">
-                <div class="entry-left">
-                    <img src="assets/logos/epfl.svg" alt="" class="logo-img">
-                </div>
-                <div class="entry-main">
-                    <p class="entry-title">EPFL — BSc Computer Science</p>
-                    <p class="entry-meta">Expected Jun 2027</p>
-                    <p class="entry-desc">Laidlaw Leadership &amp; Research Scholar</p>
-                </div>
-            </div>
-
-            <div class="entry">
-                <div class="entry-left">
-                    <img src="assets/logos/jean-monnet.png" alt="" class="logo-img">
-                </div>
-                <div class="entry-main">
-                    <p class="entry-title">Lycée Jean-Monnet, Brussels — French Science Baccalaureate</p>
-                    <p class="entry-meta">2023 · Highest honors, top 1% nationally</p>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>© 2025 Darius Dayu Giannoli</p>
-    </footer>
-
-    <!-- CV Modal -->
-    <div id="cv-modal" class="modal">
-        <div class="modal-overlay" onclick="closeCV()"></div>
-        <div class="modal-content">
-            <div class="modal-header">
-                <span class="modal-title">Curriculum Vitae</span>
-                <div class="modal-actions">
-                    <a href="assets/cv.pdf?v=3ec7179e2a90" download class="modal-btn">Download</a>
-                    <button onclick="closeCV()" class="modal-close">×</button>
-                </div>
-            </div>
-            <iframe src="" id="cv-iframe"></iframe>
-        </div>
-    </div>
-
-    <script>
-        document.querySelectorAll('[data-youtube-id]').forEach(button => {
-            button.addEventListener('click', () => {
-                const player = document.createElement('iframe');
-                player.src = `https://www.youtube-nocookie.com/embed/${button.dataset.youtubeId}?autoplay=1&mute=1&playsinline=1&rel=0`;
-                player.title = 'Drone swarm body-motion control demonstration';
-                player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-                player.allowFullscreen = true;
-                player.referrerPolicy = 'strict-origin-when-cross-origin';
-                button.replaceWith(player);
-                player.focus();
-            });
-        });
-
-        const minaMedia = document.getElementById('mina-media');
-        const mediaButtons = document.querySelectorAll('[data-media-direction]');
-        function updateMediaControls() {
-            const end = minaMedia.scrollWidth - minaMedia.clientWidth;
-            document.querySelector('.project-media-controls').hidden = end <= 2;
-            mediaButtons.forEach(button => {
-                button.disabled = Number(button.dataset.mediaDirection) < 0
-                    ? minaMedia.scrollLeft <= 2
-                    : minaMedia.scrollLeft >= end - 2;
-            });
-        }
-        mediaButtons.forEach(button => {
-            button.addEventListener('click', () => {
-                minaMedia.scrollBy({
-                    left: Number(button.dataset.mediaDirection) * (minaMedia.querySelector('figure').offsetWidth + 12),
-                    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
-                });
-            });
-        });
-        minaMedia.addEventListener('scroll', updateMediaControls, { passive: true });
-        window.addEventListener('resize', updateMediaControls);
-        updateMediaControls();
-
-        function openCV() {
-            document.getElementById('cv-modal').classList.add('active');
-            document.getElementById('cv-iframe').src = 'assets/cv.pdf?v=3ec7179e2a90';
-            document.body.style.overflow = 'hidden';
-        }
-        
-        function closeCV() {
-            document.getElementById('cv-modal').classList.remove('active');
-            document.getElementById('cv-iframe').src = '';
-            document.body.style.overflow = '';
-        }
-        
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') closeCV();
-        });
-
-    </script>
-</body>
+        </footer>
+    </body>
 </html>
