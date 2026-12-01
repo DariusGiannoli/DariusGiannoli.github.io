@@ -7,6 +7,7 @@
     --blue: #175f81;
     --line: #d6deda;
     --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --project-title: clamp(1.45rem, 2.25vw, 1.85rem);
     --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     font-family: var(--sans);
     background: var(--paper);
@@ -45,9 +46,7 @@ h3 {
     text-wrap: balance;
 }
 h1,
-.feature h3,
-.builds h3,
-.work-row h3 {
+main h3 {
     font-family: var(--serif);
     font-weight: 500;
 }
@@ -60,9 +59,6 @@ h2 {
     font-size: 1.3rem;
     line-height: 1.28;
     letter-spacing: -0.025em;
-}
-h3 {
-    line-height: 1.24;
 }
 p {
     color: var(--soft-ink);
@@ -126,9 +122,7 @@ nav {
     gap: clamp(0.8rem, 3vw, 1.7rem);
 }
 nav a,
-.links a,
-.section-head > a,
-.back {
+.links a {
     font-size: 0.9375rem;
     font-weight: 550;
 }
@@ -182,11 +176,10 @@ nav a[aria-current],
     align-items: center;
     padding: 1.75rem 0;
 }
-.feature h3,
-.builds h3,
-.work-row h3 {
-    font-size: clamp(1.65rem, 2.6vw, 2.15rem);
-    letter-spacing: -0.035em;
+main h3 {
+    font-size: var(--project-title);
+    line-height: 1.18;
+    letter-spacing: -0.025em;
 }
 h2 a,
 h3 a {
@@ -263,13 +256,13 @@ h3 a:hover {
     object-fit: cover;
 }
 .build-link .meta {
-    margin-top: 1rem;
+    margin-top: 0.8rem;
 }
+h3 a,
 .build-link h3 {
     text-decoration: underline;
     text-decoration-color: var(--line);
     text-decoration-thickness: 1px;
-    font-size: clamp(1.5rem, 2.35vw, 1.9rem);
 }
 .build-link:hover h3,
 .build-link:focus-visible h3 {
@@ -280,13 +273,15 @@ h3 a:hover {
     margin-top: 0.65rem;
 }
 .feature-heading h3 {
-    font-size: clamp(1.45rem, 2.3vw, 1.85rem);
     margin-bottom: 0.45rem;
 }
+.authors {
+    font-size: 0.9375rem;
+    line-height: 1.45;
+}
 .credit {
-    display: inline-block;
+    display: block;
     font-size: 0.875rem;
-    margin-left: 0.55rem;
     color: var(--muted);
 }
 .visitor-map {
@@ -343,10 +338,6 @@ h3 a:hover {
 .case-intro .links {
     margin-top: 1rem;
 }
-.case-intro .back {
-    display: inline-block;
-    margin-bottom: 1.6rem;
-}
 .work-row,
 .chapter {
     display: grid;
@@ -359,7 +350,6 @@ h3 a:hover {
     padding-top: 0.35rem;
 }
 .work-row h3 {
-    line-height: 1.16;
     margin-bottom: 0.55rem;
 }
 .work-row .links,
@@ -449,6 +439,9 @@ details img {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.4rem;
 }
+.demo-layout figure {
+    grid-area: media;
+}
 .demo-layout video {
     width: 100%;
     aspect-ratio: 9 / 16;
@@ -465,14 +458,19 @@ details img {
     border-radius: 0.4rem;
 }
 .demo-layout {
-    grid-template-columns: minmax(0, 18rem) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 16rem) minmax(0, 1fr);
+    grid-template-areas: "media copy";
     align-items: center;
     gap: clamp(1.5rem, 5vw, 4rem);
     border-top: 1px solid var(--line);
     padding-top: 1.6rem;
 }
 .demo-layout > div {
+    grid-area: copy;
     max-width: 52ch;
+}
+.demo-layout .links {
+    margin-top: 0.75rem;
 }
 .additional-demo {
     border-top: 1px solid var(--line);
@@ -489,7 +487,7 @@ details img {
     width: 100%;
     border-radius: 0.5rem;
 }
-.appointment-grid article:target h3 {
+.appointments-list article:target h3 {
     color: var(--blue);
 }
 .affiliations {
@@ -525,69 +523,53 @@ details img {
 .affiliations a:hover {
     text-decoration: underline;
 }
-.appointment-grid {
+.appointments-list article {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin: 1.65rem 0 2.15rem;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    padding-block: 1.6rem;
 }
-.appointment-grid article {
-    padding-inline: 1.4rem;
-    border-inline-start: 1px solid var(--line);
+.appointments-list article + article {
+    border-top: 1px solid var(--line);
 }
-.appointment-grid article:first-child {
-    padding-inline-start: 0;
-    border: 0;
-}
-.appointment-grid article:last-child {
-    padding-inline-end: 0;
+.appointments-list header {
+    display: grid;
+    grid-template-columns: 4.5rem 1fr;
+    align-items: start;
+    gap: 1rem;
 }
 .school-marks {
-    display: flex;
-    align-items: center;
-    gap: 0.65rem;
-    height: 3.2rem;
-    margin-bottom: 1rem;
+    display: grid;
+    place-items: start center;
+    padding-top: 0.25rem;
 }
-.appointment-grid h3 {
-    font: 500 clamp(1.65rem, 2.5vw, 1.95rem)/1.12 var(--serif);
-    letter-spacing: -0.03em;
+.appointments-list h3 {
+    font-size: clamp(1.3rem, 2vw, 1.55rem);
 }
-.appointment-grid .lab {
-    font-size: 0.98rem;
-    margin-top: 0.4rem;
+.appointments-list .lab {
+    margin-top: 0.35rem;
+    font-size: 0.9375rem;
 }
 .appointment-role {
-    font-size: 1rem;
+    font-size: 0.9375rem;
     font-weight: 600;
     color: var(--ink);
-    margin-top: 1rem;
+    margin-top: 0.55rem;
 }
-.appointment-grid .meta {
-    margin: 0.12rem 0 0.85rem;
+.institution .meta {
+    margin: 0;
 }
-.appointment-grid .links,
-.appointment-grid p[id] + p {
-    margin-top: 0.65rem;
+.appointment-copy .links,
+.appointment-copy p[id] + p {
+    margin-top: 0.55rem;
+}
+.section-head + .work-row {
+    border-top: 0;
 }
 .team-logo {
     object-fit: contain;
     object-position: left;
     margin-bottom: 0.6rem;
-}
-.leadership .section-head {
-    border-bottom: 0;
-}
-@media (min-width: 701px) {
-    .appointment-grid article {
-        display: grid;
-        grid-row: span 3;
-        grid-template-rows: subgrid;
-        row-gap: 0.9rem;
-    }
-    .appointment-grid .appointment-role,
-    .appointment-grid .meta {
-        margin-block: 0;
-    }
 }
 @media (max-width: 700px) {
     .affiliations {
@@ -598,27 +580,25 @@ details img {
     .affiliations ul {
         gap: 1.2rem;
     }
-    .appointment-grid {
+    .appointments-list article {
         grid-template-columns: 1fr;
-        margin: 0;
+        gap: 0.85rem;
+        padding-block: 1.25rem;
     }
-    .appointment-grid article,
-    .appointment-grid article:first-child {
-        padding: 1.35rem 0;
-        border: 0;
-    }
-    .appointment-grid article + article {
-        border-top: 1px solid var(--line);
+    .appointments-list header {
+        grid-template-columns: minmax(0, 1fr) 4.5rem;
+        align-items: start;
     }
     .school-marks {
-        float: right;
-        margin: 0 0 0.5rem 0.8rem;
+        grid-column: 2;
+        grid-row: 1;
+        justify-items: end;
+        padding: 0;
     }
-    .appointment-role {
-        clear: both;
+    .institution {
+        grid-column: 1;
+        grid-row: 1;
     }
-}
-@media (max-width: 700px) {
     .wrap {
         width: calc(100% - 2.5rem);
     }
@@ -685,16 +665,13 @@ details img {
     .case-intro {
         padding: 1.75rem 0;
     }
-    .credit {
-        display: block;
-        margin-left: 0;
-    }
     .demo-layout {
         grid-template-columns: 1fr;
+        grid-template-areas: "copy" "media";
         gap: 1.2rem;
     }
     .demo-layout figure {
-        width: min(100%, 17rem);
+        width: min(100%, 15rem);
         justify-self: center;
     }
     .photos {
@@ -718,6 +695,14 @@ details img {
     }
     .intro > img {
         width: 2.75rem;
+    }
+}
+@media (max-width: 360px) {
+    .header-inner {
+        width: calc(100% - 1.5rem);
+    }
+    .header-inner nav {
+        gap: 0.45rem;
     }
 }
 @media (max-width: 310px) {
@@ -778,26 +763,6 @@ details img {
         transition:
             color 130ms ease,
             background-color 130ms ease;
-    }
-}
-@media (min-width: 701px) and (max-width: 900px) {
-    .appointment-grid {
-        grid-template-columns: 1fr;
-        margin: 0;
-    }
-    .appointment-grid article,
-    .appointment-grid article:first-child {
-        grid-row: auto;
-        grid-template: auto auto / minmax(12rem, 0.8fr) minmax(0, 1.2fr);
-        gap: 0.6rem 2rem;
-        padding: 1.5rem 0;
-        border: 0;
-    }
-    .appointment-grid article + article {
-        border-top: 1px solid var(--line);
-    }
-    .appointment-grid article header {
-        grid-row: span 2;
     }
 }
 @media (max-width: 420px) {
