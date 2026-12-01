@@ -7,14 +7,14 @@
         <title>Work | Darius Giannoli</title>
         <meta
             name="description"
-            content="Six research and engineering projects in aerial robotics, teleoperation, prosthetics and embedded sensing."
+            content="Research experience at EPFL, NUS and NTU, and engineering leadership on humanoid robotics and prosthetic grasping."
         />
         <meta name="author" content="Darius Dayu Giannoli" />
         <link rel="canonical" href="https://dariusgiannoli.com/work/" />
         <meta property="og:title" content="Work | Darius Giannoli" />
         <meta
             property="og:description"
-            content="Six research and engineering projects in aerial robotics, teleoperation, prosthetics and embedded sensing."
+            content="Research experience at EPFL, NUS and NTU, and engineering leadership on humanoid robotics and prosthetic grasping."
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://dariusgiannoli.com/work/" />
@@ -37,108 +37,132 @@
         <main id="main" class="wrap" tabindex="-1">
             <header class="page-intro">
                 <h1>Work</h1>
-                <p>Research and engineering projects from EPFL, NUS and NTU.</p>
+                <p>
+                    I study aerial robotics at <a href="#epfl-lis">EPFL</a>. In 2026, I worked in
+                    Singapore on soft sensors at
+                    <a href="#nus">NUS</a> and stereo vision at <a href="#ntu-research">NTU</a>.
+                </p>
             </header>
-            <article class="work-row" id="morphing-drones">
-                <p class="meta">EPFL LIS<br /><span class="when">Sep 2026 – present</span></p>
-                <div>
-                    <h2>World models for morphing drones</h2>
-                    <p>
-                        I’m developing world models to control a quadrotor’s flight and changes in
-                        its shape together. This is my current project at EPFL’s Laboratory of
-                        Intelligent Systems.
-                    </p>
-                    <div class="links">
-                        <a href="https://www.epfl.ch/labs/lis/"
-                            >Laboratory of Intelligent Systems</a
-                        >
-                    </div>
+            <section class="appointments" aria-labelledby="experience">
+                <div class="section-head"><h2 id="experience">Research experience</h2></div>
+                <div class="appointment-grid">
+                    <article id="epfl-lis">
+                        <div class="school-marks">
+                            <img src="/assets/logos/epfl.svg" alt="" width="94" height="27" />
+                            <img src="/assets/logos/lis.png" alt="" width="40" height="40" />
+                        </div>
+                        <h3>EPFL</h3>
+                        <p class="lab">
+                            <a href="https://www.epfl.ch/labs/lis/"
+                                >Laboratory of Intelligent Systems</a
+                            >
+                        </p>
+                        <p class="appointment-role">Student Researcher</p>
+                        <p class="meta">Jun 2025 – present · Lausanne</p>
+                        <p id="morphing-drones">
+                            Since September 2026, I’ve been developing world models to control a
+                            quadrotor’s flight as it changes shape.
+                        </p>
+                        <p id="swarm-control">
+                            I also designed the body-motion interface for our swarm study. Yang Chen
+                            and I contributed equally to the paper.
+                        </p>
+                        <div class="links">
+                            <a href="/work/swarm-control/">Swarm study</a>
+                            <a href="https://arxiv.org/abs/2609.18881">Paper</a>
+                        </div>
+                    </article>
+                    <article id="nus">
+                        <div class="school-marks">
+                            <img src="/assets/logos/nus_logo.png" alt="" width="39" height="50" />
+                        </div>
+                        <h3>National University of Singapore</h3>
+                        <p class="lab">Soft Robotics Laboratory</p>
+                        <p class="appointment-role">Research Intern</p>
+                        <p class="meta">Jul – Sep 2026 · Singapore</p>
+                        <p id="soft-sensors">
+                            I wrote firmware to connect three-axis soft sensors in a chain. I
+                            calibrated the sensors and processed their signals for use in deformable
+                            robots.
+                        </p>
+                        <div class="links">
+                            <a href="https://cde.nus.edu.sg/me/staff/cecilia-laschi/"
+                                >Lab supervisor, Cecilia Laschi</a
+                            >
+                        </div>
+                    </article>
+                    <article id="ntu-research">
+                        <div class="school-marks">
+                            <img src="/assets/logos/ntu.svg" alt="" width="39" height="50" />
+                        </div>
+                        <h3>Nanyang Technological University</h3>
+                        <p class="lab">Robotics Research Center</p>
+                        <p class="appointment-role">Research Intern · Global Connect Fellow</p>
+                        <p class="meta">Feb – Mar 2026 · Singapore</p>
+                        <p>
+                            I developed a memory-efficient method for recognizing objects and
+                            benchmarked recognition and localization models on stereo images. The
+                            poster shows how 60 features represent each object.
+                        </p>
+                        <div class="links">
+                            <a href="/assets/posters/ntu-recognition-benchmark.pdf">Poster (PDF)</a>
+                            <a href="https://github.com/DariusGiannoli/RecognitionBenchmark"
+                                >Code</a
+                            >
+                            <a href="/assets/media/ntu/ming.webp">Lab photo</a>
+                        </div>
+                    </article>
                 </div>
-            </article>
-            <article class="work-row" id="swarm-control">
-                <p class="meta">EPFL LIS<br /><span class="when">Started Jun 2025</span></p>
-                <div>
-                    <h2>
-                        <a href="/work/swarm-control/"
-                            >Steering a simulated swarm with body motion</a
-                        >
-                    </h2>
-                    <p>
-                        I designed a body-motion interface for first-person swarm control. Yang Chen
-                        and I contributed equally to the study comparing it with a handheld
-                        controller.
-                    </p>
-                    <div class="links">
-                        <a href="/work/swarm-control/">Read the study</a
-                        ><a href="https://arxiv.org/abs/2609.18881">Paper</a>
-                    </div>
+            </section>
+            <section class="leadership" aria-labelledby="leadership-title">
+                <div class="section-head">
+                    <h2 id="leadership-title">Engineering leadership</h2>
                 </div>
-            </article>
-            <article class="work-row" id="mina">
-                <p class="meta">EPFL AI Team<br /><span class="when">Dec 2025 – Jul 2026</span></p>
-                <div>
-                    <h2><a href="/work/mina/">Mina humanoid</a></h2>
-                    <p>
-                        I led the nine-student team developing Mina and contributed to its VR
-                        teleoperation and imitation-learning pipelines.
+                <article class="work-row" id="mina">
+                    <p class="meta">
+                        <img
+                            class="team-logo"
+                            src="/assets/logos/ai-team.png"
+                            alt=""
+                            width="76"
+                            height="46"
+                        />EPFL AI Team<br /><span class="when">Dec 2025 – Jul 2026</span>
                     </p>
-                    <div class="links">
-                        <a href="/work/mina/">Explore Mina</a
-                        ><a href="https://github.com/SAPIEN-AIT">Team repositories</a>
+                    <div>
+                        <h3><a href="/work/mina/">Mina humanoid</a></h3>
+                        <p>
+                            I led the nine-student team developing Mina and contributed to its VR
+                            teleoperation and imitation-learning pipelines.
+                        </p>
+                        <div class="links">
+                            <a href="/work/mina/">Explore Mina</a
+                            ><a href="https://github.com/SAPIEN-AIT">Team repositories</a>
+                        </div>
                     </div>
-                </div>
-            </article>
-            <article class="work-row" id="npulse">
-                <p class="meta">EPFL N-Pulse<br /><span class="when">Sep – Nov 2025</span></p>
-                <div>
-                    <h2><a href="/work/prostgrasp/">ProstGrasp</a></h2>
-                    <p>
-                        I led 12 graduate students working on a prosthetic hand and developed a
-                        pipeline that combined point-cloud segmentation and speech recognition.
+                </article>
+                <article class="work-row" id="npulse">
+                    <p class="meta">
+                        <img
+                            class="team-logo"
+                            src="/assets/logos/npulse.svg"
+                            alt=""
+                            width="90"
+                            height="35"
+                        />EPFL N-Pulse<br /><span class="when">Sep – Nov 2025</span>
                     </p>
-                    <div class="links">
-                        <a href="/work/prostgrasp/">See the build</a
-                        ><a href="https://github.com/DariusGiannoli/ProstGrasp">Code</a>
+                    <div>
+                        <h3><a href="/work/prostgrasp/">ProstGrasp</a></h3>
+                        <p>
+                            I led 12 graduate students working on a prosthetic hand and developed a
+                            pipeline that combined point-cloud segmentation and speech recognition.
+                        </p>
+                        <div class="links">
+                            <a href="/work/prostgrasp/">See the build</a
+                            ><a href="https://github.com/DariusGiannoli/ProstGrasp">Code</a>
+                        </div>
                     </div>
-                </div>
-            </article>
-            <article class="work-row" id="soft-sensors">
-                <p class="meta">
-                    NUS Soft Robotics Lab<br /><span class="when">Jul – Sep 2026</span>
-                </p>
-                <div>
-                    <h2>Chaining triaxial soft sensors</h2>
-                    <p>
-                        I wrote embedded firmware to connect multiple three-axis soft sensors in a
-                        chain, calibrated the sensors, and processed their signals for integration
-                        into deformable robots.
-                    </p>
-                    <div class="links">
-                        <a href="https://cde.nus.edu.sg/me/staff/cecilia-laschi/">Lab supervisor</a>
-                    </div>
-                </div>
-            </article>
-            <article class="work-row" id="ntu-research">
-                <p class="meta">
-                    NTU Robotics Research Center<br /><span class="when">Feb – Mar 2026</span>
-                </p>
-                <div>
-                    <h2>Lightweight stereo recognition</h2>
-                    <p>
-                        During my Global Connect Fellowship, I developed a memory-efficient
-                        recognition method and benchmarked object recognition and localization on
-                        stereo image pairs. The poster describes how a compact, 60-dimensional
-                        feature vector represents an object.
-                    </p>
-                    <div class="links">
-                        <a href="/assets/posters/ntu-recognition-benchmark.pdf"
-                            >Research poster (PDF)</a
-                        ><a href="https://github.com/DariusGiannoli/RecognitionBenchmark"
-                            >Benchmark code</a
-                        ><a href="/assets/media/ntu/ming.webp">Lab photo</a>
-                    </div>
-                </div>
-            </article>
+                </article>
+            </section>
         </main>
         <footer class="wrap footer">
             <span>Darius Dayu Giannoli</span>

@@ -47,7 +47,7 @@ h3 {
 h1,
 .feature h3,
 .compact h3,
-.work-row h2 {
+.work-row h3 {
     font-family: var(--serif);
     font-weight: 500;
 }
@@ -186,7 +186,7 @@ nav a[aria-current="page"],
 }
 .feature h3,
 .compact h3,
-.work-row h2 {
+.work-row h3 {
     font-size: clamp(1.65rem, 2.6vw, 2.15rem);
     letter-spacing: -0.035em;
 }
@@ -304,7 +304,7 @@ h3 a:hover {
 .work-row > .meta {
     padding-top: 0.35rem;
 }
-.work-row h2 {
+.work-row h3 {
     line-height: 1.16;
     margin-bottom: 0.55rem;
 }
@@ -402,6 +402,120 @@ details img {
 .prost-demo {
     align-items: center;
     gap: 2.4rem;
+}
+.affiliations {
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+    margin: -1.25rem 0 1.75rem;
+}
+.affiliations h2 {
+    font: 550 0.94rem/1.4 var(--sans);
+    color: var(--muted);
+    letter-spacing: 0;
+}
+.affiliations ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.affiliations a {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    color: var(--ink);
+    font-size: 0.94rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+.affiliations a:hover {
+    text-decoration: underline;
+}
+.appointment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 1.65rem 0 2.15rem;
+}
+.appointment-grid article {
+    padding-inline: 1.4rem;
+    border-inline-start: 1px solid var(--line);
+}
+.appointment-grid article:first-child {
+    padding-inline-start: 0;
+    border: 0;
+}
+.appointment-grid article:last-child {
+    padding-inline-end: 0;
+}
+.school-marks {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    height: 3.2rem;
+    margin-bottom: 1rem;
+}
+.appointment-grid h3 {
+    font: 500 clamp(1.65rem, 2.5vw, 1.95rem)/1.12 var(--serif);
+    letter-spacing: -0.03em;
+}
+.appointment-grid .lab {
+    font-size: 0.98rem;
+    margin-top: 0.4rem;
+}
+.appointment-role {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-top: 1rem;
+}
+.appointment-grid .meta {
+    margin: 0.12rem 0 0.85rem;
+}
+.appointment-grid .links,
+.appointment-grid p[id] + p {
+    margin-top: 0.65rem;
+}
+.team-logo {
+    object-fit: contain;
+    object-position: left;
+    margin-bottom: 0.6rem;
+}
+.leadership .section-head {
+    border-bottom: 0;
+}
+@media (max-width: 700px) {
+    .affiliations {
+        flex-wrap: wrap;
+        gap: 0.2rem 1rem;
+        margin: -0.45rem 0 1.15rem;
+    }
+    .affiliations ul {
+        gap: 1.2rem;
+    }
+    .appointment-grid {
+        grid-template-columns: 1fr;
+        margin: 0;
+    }
+    .appointment-grid article,
+    .appointment-grid article:first-child {
+        padding: 1.35rem 0;
+        border: 0;
+    }
+    .appointment-grid article + article {
+        border-top: 1px solid var(--line);
+    }
+    .school-marks {
+        float: right;
+        margin: 0 0 0.5rem 0.8rem;
+    }
+    .appointment-role {
+        clear: both;
+    }
 }
 @media (max-width: 700px) {
     .wrap {
