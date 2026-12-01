@@ -170,11 +170,11 @@ nav a[aria-current],
 }
 .feature {
     display: grid;
-    grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
-    grid-template-areas: "media heading" "media copy";
-    column-gap: clamp(1.5rem, 3.5vw, 2.75rem);
-    align-items: center;
-    padding: 1.75rem 0;
+    grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);
+    grid-template-areas: "heading media" "copy media" "reference reference";
+    gap: 0.75rem clamp(1.5rem, 3vw, 2rem);
+    align-items: start;
+    padding: 1rem 0 1.25rem;
 }
 main h3 {
     font-size: var(--project-title);
@@ -200,20 +200,21 @@ h3 a:hover {
 }
 .feature-heading {
     grid-area: heading;
-    align-self: end;
 }
 .feature .swarm {
     grid-area: media;
+    align-self: center;
 }
 .feature-copy {
     grid-area: copy;
-    align-self: start;
 }
-.feature-copy > p {
-    margin-top: 0.65rem;
-}
-.feature-copy .links {
-    margin-top: 0.85rem;
+.feature-reference {
+    grid-area: reference;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.45rem 1.5rem;
 }
 .visual {
     display: block;
@@ -272,15 +273,15 @@ h3 a,
 .builds article > p {
     margin-top: 0.65rem;
 }
-.feature-heading h3 {
-    margin-bottom: 0.45rem;
+.feature-heading .meta {
+    margin-bottom: 0.2rem;
 }
 .authors {
     font-size: 0.9375rem;
     line-height: 1.45;
 }
 .credit {
-    display: block;
+    display: inline-block;
     font-size: 0.875rem;
     color: var(--muted);
 }
@@ -571,6 +572,11 @@ details img {
     object-position: left;
     margin-bottom: 0.6rem;
 }
+@media (min-width: 701px) and (max-width: 900px) {
+    .feature {
+        grid-template-areas: "heading heading" "copy media" "reference reference";
+    }
+}
 @media (max-width: 700px) {
     .affiliations {
         flex-wrap: wrap;
@@ -632,11 +638,7 @@ details img {
     }
     .feature {
         grid-template-columns: 1fr;
-        grid-template-areas: "heading" "media" "copy";
-        padding: 1.25rem 0 1.5rem;
-    }
-    .feature .visual {
-        margin: 0.85rem 0 0.2rem;
+        grid-template-areas: "heading" "copy" "media" "reference";
     }
     .builds {
         grid-template-columns: 1fr;
