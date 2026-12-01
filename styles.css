@@ -181,7 +181,6 @@ nav a[aria-current],
     column-gap: clamp(1.5rem, 3.5vw, 2.75rem);
     align-items: center;
     padding: 1.75rem 0;
-    border-bottom: 1px solid var(--line);
 }
 .feature h3,
 .builds h3,
@@ -280,20 +279,9 @@ h3 a:hover {
 .builds article > p {
     margin-top: 0.65rem;
 }
-.publications {
-    padding: 1.4rem 0 2.65rem;
-    border-top: 1px solid var(--line);
-}
-.publications article {
-    margin: 1.35rem 0 0;
-    max-width: 43rem;
-}
-.publications h3 {
-    font-size: 1.16rem;
-    margin-bottom: 0.55rem;
-}
-.publications .links {
-    margin-top: 0.65rem;
+.feature-heading h3 {
+    font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+    margin-bottom: 0.45rem;
 }
 .credit {
     display: inline-block;
