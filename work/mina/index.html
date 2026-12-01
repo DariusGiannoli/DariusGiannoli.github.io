@@ -31,7 +31,7 @@
             <div class="wrap header-inner">
                 <a class="wordmark" href="/">Darius Giannoli</a>
                 <nav aria-label="Main navigation">
-                    <a href="/work/">Work</a>
+                    <a href="/work/" aria-current="location">Experience</a>
                     <a href="/#publications">Publications</a>
                     <a href="/assets/cv.pdf" aria-label="CV (PDF)">CV</a>
                 </nav>
@@ -39,7 +39,7 @@
         </header>
         <main id="main" class="wrap" tabindex="-1">
             <header class="case-intro">
-                <a class="back" href="/work/">All work</a>
+                <a class="back" href="/work/#mina">Engineering leadership</a>
                 <p class="meta">EPFL AI Team · Dec 2025 – Jul 2026</p>
                 <h1>Mina humanoid</h1>
                 <p class="lede">
@@ -51,7 +51,7 @@
                     ><a href="https://github.com/SAPIEN-AIT/mina-teleop">Teleoperation code</a>
                 </div>
             </header>
-            <div id="mina-media" class="media-grid">
+            <section id="mina-media" class="demo-layout">
                 <figure>
                     <video
                         controls
@@ -68,6 +68,25 @@
                         <a href="/assets/media/mina/teleoperation.mp4">Video file</a>
                     </figcaption>
                 </figure>
+                <div>
+                    <h2>Teaching Mina a grasp</h2>
+                    <p>
+                        I worked on the VR teleoperation and imitation-learning pipelines. Using the
+                        headset, an operator could demonstrate a movement on the robot. We used
+                        those demonstrations to explore how Mina could learn a grasp.
+                    </p>
+                    <div class="links">
+                        <a href="https://github.com/SAPIEN-AIT/mina-il"
+                            >Imitation-learning repository</a
+                        >
+                    </div>
+                </div>
+            </section>
+            <details
+                class="additional-demo"
+                ontoggle="if (!this.open) this.querySelector('video').pause();"
+            >
+                <summary>Watch Mina in the support frame</summary>
                 <figure>
                     <video
                         controls
@@ -84,23 +103,7 @@
                         <a href="/assets/media/mina/mina.mp4">Video file</a>
                     </figcaption>
                 </figure>
-            </div>
-            <section class="chapter">
-                <h2>My contribution</h2>
-                <div>
-                    <p>
-                        Alongside leading the project, I contributed to the VR teleoperation and
-                        imitation-learning pipelines for autonomous grasping. Teleoperation gave us
-                        a way to demonstrate a motion on the robot. The learning work explored how
-                        Mina could reproduce grasping behaviour from demonstrations.
-                    </p>
-                    <div class="links">
-                        <a href="https://github.com/SAPIEN-AIT/mina-il"
-                            >Imitation-learning repository</a
-                        >
-                    </div>
-                </div>
-            </section>
+            </details>
             <section class="chapter">
                 <h2>The team</h2>
                 <div>
@@ -137,6 +140,12 @@
                     </div>
                 </div>
             </section>
+            <nav class="project-nav" aria-label="More portfolio work">
+                <a href="/work/prostgrasp/"
+                    ><span class="meta">Next project</span><strong>ProstGrasp</strong></a
+                >
+                <a href="/work/">Full experience</a>
+            </nav>
         </main>
         <footer class="wrap footer">
             <span>Darius Dayu Giannoli</span>
