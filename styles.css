@@ -347,16 +347,29 @@ figcaption {
 }
 .play-demo span {
     position: absolute;
-    bottom: 1rem;
-    left: 1rem;
-    background: var(--paper);
-    color: var(--ink);
-    padding: 0.42rem 0.85rem;
+    bottom: 0.75rem;
+    right: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #142333;
+    color: white;
+    padding: 0.42rem 0.75rem;
     border-radius: 0.3rem;
     font-size: 0.925rem;
     font-weight: 600;
 }
-.study-demo iframe {
+.play-demo span::before {
+    content: "";
+    border-block: 0.3rem solid transparent;
+    border-left: 0.48rem solid currentColor;
+}
+.swarm:focus-within {
+    outline: 3px solid var(--blue);
+    outline-offset: 4px;
+}
+.study-demo iframe,
+.swarm iframe {
     width: 100%;
     aspect-ratio: 16/9;
     display: block;
@@ -487,6 +500,18 @@ details img {
 }
 .leadership .section-head {
     border-bottom: 0;
+}
+@media (min-width: 701px) {
+    .appointment-grid article {
+        display: grid;
+        grid-row: span 3;
+        grid-template-rows: subgrid;
+        row-gap: 0.9rem;
+    }
+    .appointment-grid .appointment-role,
+    .appointment-grid .meta {
+        margin-block: 0;
+    }
 }
 @media (max-width: 700px) {
     .affiliations {

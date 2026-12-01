@@ -23,6 +23,7 @@
         <link rel="stylesheet" href="/styles.css" />
         <link rel="stylesheet" href="/birthday.css" />
         <script defer src="/home.js"></script>
+        <script defer src="/work/swarm-control/demo.js"></script>
         <script defer src="/birthday.js"></script>
         <script type="application/ld+json">
             {
@@ -69,10 +70,11 @@
                 <div>
                     <h1>Darius Dayu Giannoli</h1>
                     <p>
-                        I study computer science at EPFL. At the
-                        <a href="https://www.epfl.ch/labs/lis/">Laboratory of Intelligent Systems</a
-                        >, I’m exploring how a drone can learn to control its flight as it changes
-                        shape.
+                        At
+                        <a href="https://www.epfl.ch/labs/lis/"
+                            >EPFL’s Laboratory of Intelligent Systems</a
+                        >, I develop world models for drones that change shape in flight.
+                        I’m a computer science student and a Laidlaw Scholar.
                     </p>
                     <div class="links">
                         <a href="mailto:darius.giannoli@epfl.ch">Email</a
@@ -93,14 +95,9 @@
                 <h2 id="affiliations-title">Research experience</h2>
                 <ul>
                     <li>
-                        <a href="/work/#epfl-lis"
-                            ><img
-                                src="/assets/logos/epfl.svg"
-                                alt="EPFL"
-                                width="70"
-                                height="21"
-                            /><span>LIS</span></a
-                        >
+                        <a href="/work/#epfl-lis">
+                            <img src="/assets/logos/epfl.svg" alt="EPFL" width="70" height="21" />
+                        </a>
                     </li>
                     <li>
                         <a href="/work/#nus"
@@ -127,28 +124,30 @@
                     <a href="/work/">All work</a>
                 </div>
                 <article id="swarm-control" class="feature">
-                    <a
-                        class="visual swarm"
-                        href="/work/swarm-control/"
-                        aria-label="Read the swarm control study"
-                        ><img
-                            src="/assets/media/swarm/demo.jpg"
-                            alt="An operator wearing a VR headset steers a swarm through a simulated obstacle course."
-                            width="1280"
-                            height="720"
-                            decoding="async"
-                    /></a>
+                    <div class="visual swarm">
+                        <a class="play-demo" href="https://www.youtube.com/watch?v=TvPpD1oifpQ">
+                            <img
+                                src="/assets/media/swarm/operator-view.webp"
+                                alt="The operator and the flight path seen inside the headset."
+                                width="800"
+                                height="450"
+                                decoding="async"
+                            />
+                            <span>Play demonstration</span>
+                        </a>
+                    </div>
                     <div class="feature-copy">
-                        <p class="meta">EPFL LIS · IEEE SII 2027</p>
+                        <p class="meta">Co-first author · Accepted to IEEE SII 2027</p>
                         <h3>
                             <a href="/work/swarm-control/"
                                 >Steering a simulated swarm with body motion</a
                             >
                         </h3>
                         <p>
-                            We compared body motion with a handheld controller. Fourteen people
-                            completed the course in 19.4% less time with body motion, though they
-                            reported greater physical demand.
+                            I designed the interface that lets a person steer 15 simulated drones
+                            with their upper body. In our study, 14 people finished the course in
+                            <strong>19.4% less time</strong> than with a handheld controller. They
+                            also reported greater physical effort.
                         </p>
                         <div class="links">
                             <a href="/work/swarm-control/">Read the study</a
@@ -181,22 +180,27 @@
                     </a>
                     <div class="feature-copy">
                         <p class="meta">EPFL AI Team · 2025–26</p>
-                        <h3><a href="/work/mina/">Mina humanoid</a></h3>
+                        <h3><a href="/work/mina/">Mina, a teleoperated humanoid</a></h3>
                         <p>
-                            I launched and led a nine-student team building Mina, a humanoid based
-                            on Berkeley Humanoid Lite. I worked on VR teleoperation and imitation
-                            learning for grasping.
+                            I started and led the nine-student team that built Mina on the Berkeley
+                            Humanoid Lite platform. I helped develop the software for VR
+                            teleoperation and for learning grasps from demonstrations.
                         </p>
-                        <div class="links"><a href="/work/mina/">Explore Mina</a></div>
+                        <div class="links"><a href="/work/mina/">See Mina in action</a></div>
                     </div>
                 </article>
                 <article class="compact" id="npulse">
                     <div>
                         <p class="meta">EPFL N-Pulse · 2025</p>
-                        <h3><a href="/work/prostgrasp/">ProstGrasp</a></h3>
+                        <h3>
+                            <a href="/work/prostgrasp/"
+                                >ProstGrasp, a vision- and voice-guided hand</a
+                            >
+                        </h3>
                         <p>
-                            I led the software and haptics team developing vision- and voice-guided
-                            grasping for a prosthetic hand.
+                            I led 12 graduate students on software and haptics. I built the grasping
+                            pipeline that combines speech recognition with 3D data from a depth
+                            camera.
                         </p>
                     </div>
                     <a href="/work/prostgrasp/">See the build</a>
